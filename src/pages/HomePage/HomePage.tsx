@@ -13,7 +13,10 @@ export type Poem = {
 
 export const HomePage = () => {
   const navigate = useNavigate();
-  const [poems, setPoems] = useState([]);
+  const [poems] = useState<Poem[]>(() => {
+    const savedPoems = localStorage.getItem('poems');
+    return savedPoems ? JSON.parse(savedPoems) : [];
+  });
 
   const handleExitClick = () => {
     cookieService.deleteCookie();
@@ -25,12 +28,6 @@ export const HomePage = () => {
 
     if (!token) {
       navigate('/');
-    }
-
-    const savedPoems = localStorage.getItem('poems');
-
-    if (savedPoems) {
-      setPoems(JSON.parse(savedPoems));
     }
   }, [navigate]);
 
