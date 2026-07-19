@@ -1,0 +1,11 @@
+.input {
+  box-sizing: border-box;
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  height: auto;
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--border-radius);
+  color: var(--border-color);
+  font-family: Onest, sans-serif;
+}

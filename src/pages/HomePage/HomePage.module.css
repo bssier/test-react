@@ -1,0 +1,47 @@
+.homePageContainer {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  min-height: 70px;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.btnContainer {
+  height: auto;
+  max-width: 100px;
+}
+
+.homePageMain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 40px;
+}
+
+.homePageTextHeader {
+  color: white;
+  font-family: Onest, sans-serif;
+}
+
+.poemList {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.noSongs {
+  color: white;
+  font-family: Onest, sans-serif;
+}

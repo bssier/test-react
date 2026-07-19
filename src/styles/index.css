@@ -1,0 +1,11 @@
+@import './variables.css';
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  background: var(--background-base);
+}

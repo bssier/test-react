@@ -1,0 +1,9 @@
+:root {
+  --background-base: #121212;
+  --border-color: #7c7c7c;
+  --btn-color: #1ed760;
+  --error-color: #ed2c3f;
+
+  --border-radius: 4px;
+  --btn-border-radius: 9999px;
+}

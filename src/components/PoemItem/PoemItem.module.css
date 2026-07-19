@@ -1,0 +1,38 @@
+.poemItem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 400px;
+  width: 100%;
+  background-color: black;
+  padding: 30px;
+  border-radius: 30px;
+}
+
+.poemErr {
+  color: var(--error-color);
+  font-family: Onest, sans-serif;
+  font-size: 20px;
+}
+
+.poemHeader {
+  color: white;
+  font-family: Onest, sans-serif;
+}
+
+.songLine {
+  color: var(--btn-color);
+  font-family: Onest, sans-serif;
+}
+
+.loadingText {
+  color: white;
+  font-family: Onest, sans-serif;
+}
+
+.poemEdn {
+  color: white;
+  font-family: Onest, sans-serif;
+}

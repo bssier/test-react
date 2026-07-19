@@ -1,0 +1,10 @@
+.button {
+  height: auto;
+  width: 100%;
+  font-family: Onest, sans-serif;
+  padding: 10px;
+  border-radius: var(--btn-border-radius);
+  background-color: var(--btn-color);
+  border: none;
+  box-sizing: border-box;
+}

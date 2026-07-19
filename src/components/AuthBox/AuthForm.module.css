@@ -1,0 +1,41 @@
+.authForm {
+  height: auto;
+  max-width: 300px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.authLabel {
+  color: var(--border-color);
+  font-family: Onest, sans-serif;
+  font-size: 12px;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+
+.authButton {
+  height: auto;
+  width: 100%;
+  font-family: Onest, sans-serif;
+  padding: 10px;
+  border-radius: var(--btn-border-radius);
+  background-color: var(--btn-color);
+  border: none;
+  box-sizing: border-box;
+}
+
+.formError {
+  color: var(--error-color);
+  font-family: Onest, sans-serif;
+  font-size: 12px;
+}
